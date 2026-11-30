@@ -1,0 +1,17 @@
+﻿node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+.vercel/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.tsbuildinfo
